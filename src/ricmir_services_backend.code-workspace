@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "ricmir_services_backend",
+			"path": "../../ricmir_services_backend"
+		},
+		{
+			"name": "src",
+			"path": "."
+		},
+		{
+			"name": "sql",
+			"path": "../sql"
+		}
+	],
+	"settings": {}
+}
